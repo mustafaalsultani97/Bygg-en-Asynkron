@@ -26,3 +26,10 @@ const verifyCustomer = (custumerId) =>
     }, 800);
   }
   
+  const processPayment = (total) => {
+    if (total > 500) {
+      throw new Error("Insufficent funds")
+    } else{
+      return console.log("Betalningen lyckades" + total);
+    }
+  }
