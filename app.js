@@ -1,0 +1,15 @@
+//Steg 1: Verifiera kund
+const kundData = [
+  { id: 1, namn: "stefan" },
+  { id: 2, namn: "erik" },
+];
+const verifyCustomer = (custumerId) =>
+  new Promise((resolve, reject) => {
+    setTimeout(() => {
+      if (custumerId) {
+        resolve("foo");
+      } else {
+        return (reject = new error("Kund saknas", custumerId));
+      }
+    }, 300);
+  });
