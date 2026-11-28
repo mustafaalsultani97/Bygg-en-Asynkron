@@ -13,3 +13,16 @@ const verifyCustomer = (custumerId) =>
       }
     }, 300);
   });
+
+  // skapa mockdata senare
+
+  const exist = []
+  const checkStock = (items) => {
+    setTimeout(() => {
+      items.filter((item) => {
+        exist.push(item)
+      })
+      return exist
+    }, 800);
+  }
+  
