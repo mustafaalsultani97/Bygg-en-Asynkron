@@ -1,4 +1,4 @@
-//Steg 1: Verifiera kund 
+
 const kunder = [
   {id: 1, name: "Janne", balance: 1500},
   {id: 2, name: "Kalle", balance: 500},
@@ -15,11 +15,13 @@ const lager = [
 
 const janne = kunder[0]
 const janneItem = lager.slice(0, 1)
+
+//Steg 1: Verifiera kund 
 const verifyCustomer = (custumerId) =>
   new Promise((resolve, reject) => {
     setTimeout(() => {
       if (custumerId) {
-        resolve("foo");
+        resolve({ id: custumerId.id, name: custumerId.name});
       } else {
         return (reject = new error("Kund saknas", custumerId));
       }
